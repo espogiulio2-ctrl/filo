@@ -151,3 +151,27 @@ dialog{margin:auto;border-radius:20px}
 .duello .tratta li{padding-left:28px}
 .duello .tratta b{font-size:16px;overflow-wrap:break-word;hyphens:auto}
 .duello h2{margin-bottom:10px;overflow-wrap:anywhere}
+
+/* Gara in diretta */
+.barra{flex-wrap:wrap}
+.barra .gara{flex:0 0 100%;display:flex;gap:12px;align-items:baseline;text-align:left;border-top:1px solid #ffffff40;padding-top:6px}
+.barra .gara b{font:700 16px/1.2 var(--ui);min-width:44px}
+.barra .gara span{font-size:14px;line-height:1.2;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.conto.stanza{grid-template-columns:1fr;gap:10px}
+.conto.stanza b{font-size:clamp(48px,15vw,68px);letter-spacing:.06em;line-height:1}
+.presenti,.classifica{list-style:none;margin:8px 0 0;padding:0}
+.presenti li{border-top:1px solid var(--riga);padding:11px 0;font:600 19px/1.3 var(--read);overflow-wrap:anywhere}
+.presenti small,.classifica b small{font:500 14px var(--ui);color:var(--sub)}
+.classifica{margin:0}
+.classifica li{display:grid;grid-template-columns:30px 1fr auto auto;gap:10px;align-items:center;border-top:1px solid var(--riga);padding:12px 0;min-height:64px}
+.classifica .posto{font:700 24px/1 var(--read)}
+.classifica b{display:block;font:600 19px/1.25 var(--read);overflow-wrap:anywhere}
+.classifica div small{font-size:14px}
+.classifica strong{font:700 30px/1 var(--read)}
+.classifica li .lk{grid-column:2/-1;justify-self:start;padding-left:0;font-size:15px}
+.codice-in{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end;border-top:1px solid var(--riga);padding-top:14px}
+.codice-in .sec{width:auto;min-height:48px;padding-inline:20px}
+#g-codice{text-transform:uppercase;letter-spacing:.08em}
+#conto-via{font-variant-numeric:tabular-nums}
+[role=alert]{color:var(--no);font-weight:600}
+article h1:focus{outline:none}

@@ -1,5 +1,5 @@
 // Prima la rete, poi la copia salvata: l'app si apre anche senza connessione.
-const NOME = 'filo-1';
+const NOME = 'filo-2';
 const FILE = ['./', 'index.html', 'stile.css', 'gioco.js', 'mete.js', 'manifest.webmanifest', 'icona-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NOME).then(c => c.addAll(FILE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
